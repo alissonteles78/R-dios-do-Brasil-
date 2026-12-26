@@ -1,0 +1,24 @@
+COMO GERAR O APK PELO CELULAR USANDO GITHUB ACTIONS
+
+1. Crie uma conta gratuita em https://github.com/ (se ainda não tiver).
+2. No navegador do celular, entre em https://github.com/new
+3. Crie um repositório com o nome RadiosDoBrasil. Pode deixar Public.
+4. Extraia este ZIP usando o gerenciador de arquivos do celular.
+5. No repositório, toque em Add file > Upload files.
+6. Envie todos os arquivos e pastas que estão dentro de RadiosDoBrasilAndroid,
+   inclusive a pasta oculta .github/workflows.
+   Dica: se o site móvel não mostrar Upload files, abra o menu do navegador
+   e marque "Versão para computador".
+7. Faça o commit na branch main.
+8. Abra a aba Actions do repositório e selecione
+   "Gerar APK - Radios do Brasil".
+9. Toque em Run workflow e confirme.
+10. Quando terminar com sucesso, abra a execução e baixe o artefato
+    RadiosDoBrasil-debug. O ZIP baixado contém app-debug.apk.
+
+OBSERVAÇÕES IMPORTANTES
+- O APK gerado é uma versão inicial de teste, não uma versão publicada.
+- Esta base reproduz uma rádio a partir de um link direto de transmissão.
+- Ainda não contém catálogo nacional automático nem gravação MP3.
+- Para instalar, talvez seja necessário autorizar a instalação de apps
+  desconhecidos para o navegador/gerenciador de arquivos.

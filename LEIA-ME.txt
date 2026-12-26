@@ -1,0 +1,18 @@
+RÁDIOS DO BRASIL - PROJETO ANDROID
+
+Este ZIP contém o código-fonte de um projeto Android Studio. Não é um APK pronto.
+
+COMO GERAR O APK:
+1. Baixe e extraia este ZIP em um computador.
+2. Instale o Android Studio.
+3. Abra no Android Studio a pasta RadiosDoBrasilAndroid.
+4. Aguarde a sincronização do Gradle e a instalação dos componentes Android solicitados.
+5. Use Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. O APK de teste será criado em:
+   app/build/outputs/apk/debug/app-debug.apk
+
+IMPORTANTE:
+Esta versão inicial reproduz rádios a partir de links diretos de transmissão.
+Ela ainda não implementa catálogo nacional automático nem gravação em MP3.
+A gravação depende de implementação e testes adicionais; este projeto não deve ser
+apresentado como versão final com todos os recursos solicitados.
